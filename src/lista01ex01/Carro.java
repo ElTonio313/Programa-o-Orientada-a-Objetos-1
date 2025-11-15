@@ -7,7 +7,7 @@ Crie uma classe chamada CarroTeste:
 um os valores de seus atributos.
  */
 
-package ex01;
+package lista01ex01;
 
 public class Carro {
     private String modelo;

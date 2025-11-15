@@ -2,7 +2,7 @@
 modelo, tipo e memória interna. Além disso, cada calculadora pode ligar, desligar, realizar os
 cálculos de soma, subtração, multiplicação e divisão. Para instanciar e atribuir os valores para
 cada calculadora, declare uma classe de teste. */
-package ex04;
+package lista01ex04;
 
 public class Calculadora {
     private String marca;

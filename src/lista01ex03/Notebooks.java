@@ -3,7 +3,7 @@ por uma marca, modelo, polegadas da tela, modelo do processador, quantidade de m
 ram e capacidade de armazenamento. Como comportamento, cada notebook pode ligar,
 desligar, processar informações e conectar à internet. Para instanciar objetos e atribuir os
 valores para cada notebook, declare uma classe de teste que conterá o método main. */
-package ex03;
+package lista01ex03;
 
 public class Notebooks {
     private String marca;

@@ -1,4 +1,4 @@
-package ex03;
+package lista01ex03;
 
 public class NotebooksTeste {
     public static void main(String[] args) {

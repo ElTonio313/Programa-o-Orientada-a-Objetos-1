@@ -1,4 +1,4 @@
-package ex04;
+package lista01ex04;
 
 public class CalculadoraTeste {
 public static void main(String[] args) {

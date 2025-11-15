@@ -6,7 +6,7 @@ Crie uma classe chamada PessoaTeste:
 · Declare o método main e crie (instancie) três objetos do tipo Pessoa, atribuindo para cada
 um os valores de seus atributos.
  */
-package ex02;
+package lista01ex02;
 
 public class Pessoa {
     private String nome;
